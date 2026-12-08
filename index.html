@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE BOTANICALS | Clean Luxury Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p>COMPLIMENTARY SHIPPING ON ORDERS OVER $65 &nbsp;|&nbsp; FREE MINI SERUM WITH EVERY ROUTINE SET</p>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#collections">Shop All</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#routine">Skincare Routine</a>
+        <a href="#philosophy">Our Philosophy</a>
+      </nav>
+
+      <a href="#" class="brand-logo">LUMIÈRE<span>BOTANICALS</span></a>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn cart-trigger" id="cartTriggerBtn" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div class="search-bar-overlay" id="searchOverlay">
+      <div class="container search-bar-inner">
+        <input type="text" id="searchInput" placeholder="Search serums, cleansers, moisturizers..." />
+        <button id="searchCloseBtn" aria-label="Close search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1800&q=80" alt="Luxury Botanical Skincare" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <span class="eyebrow">CLINICAL BOTANICAL FORMULATIONS</span>
+      <h1>Radiance Rooted in<br><em>Pure Botanical Science</em></h1>
+      <p>Cold-pressed plant actives paired with dermatologist-grade peptides for luminous, barrier-strong skin.</p>
+      <div class="hero-cta-group">
+        <a href="#collections" class="btn btn-primary">Explore Collection</a>
+        <a href="#routine" class="btn btn-outline">Build Your Routine</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust & Press Strip -->
+  <section class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <span class="trust-icon">🌿</span>
+        <div>
+          <strong>100% Vegan & Cruelty-Free</strong>
+          <p>Leaping Bunny certified clean formulas</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">🔬</span>
+        <div>
+          <strong>Dermatologist Tested</strong>
+          <p>Clinically proven barrier hydration</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">♻️</span>
+        <div>
+          <strong>Refillable Glass Vessels</strong>
+          <p>Sustainable packaging, zero microplastics</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon">✨</span>
+        <div>
+          <strong>30-Day Glow Guarantee</strong>
+          <p>Love your skin or return hassle-free</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category / Filterable Catalog -->
+  <section class="catalog-section section-pad" id="collections">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">CURATED FORMULAS</span>
+        <h2>Shop Skincare Collection</h2>
+        <p>Targeted treatments formulated without parabens, sulfates, or synthetic fragrance.</p>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="filter-bar" id="categoryFilters">
+        <button class="filter-pill active" data-category="all">All Products</button>
+        <button class="filter-pill" data-category="cleansers">Cleansers</button>
+        <button class="filter-pill" data-category="serums">Serums & Treatments</button>
+        <button class="filter-pill" data-category="moisturizers">Moisturizers</button>
+        <button class="filter-pill" data-category="sets">Ritual Sets</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid">
+        <!-- Populated dynamically via js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Banner / Philosophy -->
+  <section class="split-feature section-pad" id="philosophy">
+    <div class="container split-grid">
+      <div class="split-image">
+        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=1000&q=80" alt="Botanical Serum Dropper" />
+      </div>
+      <div class="split-content">
+        <span class="eyebrow">OUR FORMULATION ETHOS</span>
+        <h2>Bio-Fermented Actives.<br>Zero Compromises.</h2>
+        <p>Every Lumière formula undergoes a 21-day cold bio-fermentation process that breaks down botanical nutrients into micro-molecules—allowing deeper dermal absorption without irritation.</p>
+        <ul class="feature-list">
+          <li><strong>Cold-Pressed Bakuchiol:</strong> Gentle plant-based retinol alternative</li>
+          <li><strong>Multi-Weight Hyaluronic Acid:</strong> 72-hour cellular moisture lock</li>
+          <li><strong>Organic White Tea & Niacinamide:</strong> Visibly brightens & refines pores</li>
+        </ul>
+        <a href="#bestsellers" class="btn btn-primary">Shop Bestsellers</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Step Routine Builder -->
+  <section class="routine-section section-pad" id="routine">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">DAILY RITUAL</span>
+        <h2>The 3-Step Luminous Ritual</h2>
+        <p>Layer in order of molecular weight for optimal hydration and radiance.</p>
+      </div>
+
+      <div class="routine-grid">
+        <div class="routine-card">
+          <div class="step-num">01</div>
+          <h3>Purify & Balance</h3>
+          <p><strong>Velvet Chamomile Milk Cleanser</strong> melts away SPF and impurities while respecting your skin's natural lipid barrier.</p>
+          <button class="btn-link quick-add-step" data-id="1">Add Step 01 — $34</button>
+        </div>
+        <div class="routine-card">
+          <div class="step-num">02</div>
+          <h3>Treat & Illuminate</h3>
+          <p><strong>Golden Nectar Vitamin C + Ferulic Serum</strong> targets dullness, hyperpigmentation, and fine lines with stabilized antioxidants.</p>
+          <button class="btn-link quick-add-step" data-id="2">Add Step 02 — $58</button>
+        </div>
+        <div class="routine-card">
+          <div class="step-num">03</div>
+          <h3>Seal & Restore</h3>
+          <p><strong>Ceramide Cloud Barrier Cream</strong> locks in active serums with 5 essential ceramides and squalane.</p>
+          <button class="btn-link quick-add-step" data-id="3">Add Step 03 — $48</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="reviews-section section-pad" id="bestsellers">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">REAL RESULTS</span>
+        <h2>Loved by 15,000+ Skincare Enthusiasts</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"My skin barrier was completely damaged from over-exfoliating. Within two weeks of using the Ceramide Cloud Cream and Nectar Serum, my redness vanished."</p>
+          <span class="reviewer">— Ananya P., Verified Buyer</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The texture of the Velvet Chamomile Cleanser feels like a luxury spa facial every morning. Zero tightness, just soft dewy skin."</p>
+          <span class="reviewer">— Maya R., Verified Buyer</span>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Finally a Vitamin C serum that doesn't oxidize or smell metallic. It layers seamlessly under sunscreen and gives an instant glass-skin glow."</p>
+          <span class="reviewer">— Sarah K., Verified Buyer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="container newsletter-inner">
+      <span class="eyebrow">JOIN THE INNER CIRCLE</span>
+      <h2>Unlock 15% Off Your First Order</h2>
+      <p>Receive early access to seasonal botanical harvests, skincare guides, and exclusive member gifts.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p class="newsletter-msg" id="newsletterMsg"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">LUMIÈRE<span>BOTANICALS</span></a>
+        <p>Clean, clinical botanical skincare crafted for lasting skin health and effortless radiance.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#collections">All Skincare</a></li>
+          <li><a href="#collections">Serums & Oils</a></li>
+          <li><a href="#collections">Moisturizers</a></li>
+          <li><a href="#collections">Gift Sets</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">Track Your Order</a></li>
+          <li><a href="#">Skincare Consultation</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="#philosophy">Our Ingredients</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Clinical Trials</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Lumière Botanicals. Demo Shopify Storefront Template.</p>
+      <div class="payment-badges">
+        <span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>APPLE PAY</span><span>SHOP PAY</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-header">
+      <h3>Your Bag (<span id="drawerItemCount">0</span>)</h3>
+      <button class="close-drawer-btn" id="closeCartBtn" aria-label="Close cart">&times;</button>
+    </div>
+
+    <!-- Free Shipping Progress Bar -->
+    <div class="shipping-meter">
+      <p id="shippingText">Add <strong>$65.00</strong> more for FREE Express Shipping</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressFill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="cart-items-container" id="cartItemsContainer">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="tax-note">Shipping & taxes calculated at checkout.</p>
+      <button class="btn btn-primary btn-full" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal-backdrop" id="productModalBackdrop">
+    <div class="product-modal" id="productModal">
+      <button class="modal-close-btn" id="closeModalBtn">&times;</button>
+      <div class="modal-body" id="modalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Demo Checkout Confirmation Modal -->
+  <div class="modal-backdrop" id="checkoutModalBackdrop">
+    <div class="checkout-modal">
+      <button class="modal-close-btn" id="closeCheckoutModalBtn">&times;</button>
+      <div class="checkout-success">
+        <div class="check-circle">✓</div>
+        <span class="eyebrow">SHOPIFY DEMO CHECKOUT</span>
+        <h2>Order Simulation Complete!</h2>
+        <p>Thank you for testing the <strong>Lumière Botanicals</strong> Shopify storefront demo. In a live Shopify store, this connects seamlessly to Shopify Checkout, Shop Pay, and Stripe.</p>
+        <div class="order-summary-box" id="demoOrderSummary"></div>
+        <button class="btn btn-primary" id="continueShoppingBtn">Continue Browsing</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
